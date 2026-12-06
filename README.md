@@ -1,19 +1,27 @@
-# Mohamed Ramadan Ali - personal profile site
+# Mohamed Ramadan Ali | portfolio site
 
-Static single-page portfolio. No build step, no JavaScript, no third-party
-dependencies, no tracking.
+Static site. No build step, no JavaScript, no tracking. The only external request
+is the Google Fonts stylesheet; everything else is local.
 
-## Files
-- index.html - the whole page
-- styles.css - all styling
-- Mohamed-Ramadan-Ali-CV.pdf - the CV the "Download CV" buttons point to
+## Upload these to the root of the GitHub Pages repo
 
-## How to publish (any one of these)
-- Netlify Drop: drag this folder onto app.netlify.com/drop. Free, instant,
-  gives an https URL; a custom domain can be added later.
-- GitHub Pages: create a repository, upload these files, then enable Pages
-  in Settings > Pages (source: main branch, root).
-- Cloudflare Pages / Vercel: create a project and upload the folder as a
-  static site (no framework, no build command).
+1. index.html
+2. work.html
+3. services-dotnet.html
+4. services-angular.html
+5. services-integrations.html
+6. services-lead.html
+7. styles.css
+8. Mohamed-Ramadan-Ali-CV.pdf
+9. img/demo-invoice-manager.jpg
+10. img/demo-clinic-booking.jpg
+11. img/demo-einvoice-gateway.jpg
 
-Any static web host works; the site only needs to serve these three files.
+index.html and styles.css replace the current files. Keep the CV filename exactly as
+it is: every download link points to it. This README is optional and does not need
+to be uploaded.
+
+## Local preview
+
+Open index.html in a browser. The pages link to each other by filename, so keep
+them in the same folder.
